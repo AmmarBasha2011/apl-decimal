@@ -43,6 +43,7 @@
 | `اقرب_سقف` | `decimal.ROUND_CEILING` | ثابت |
 | `اقرب_أرض` | `decimal.ROUND_FLOOR` | ثابت |
 | `أقصى_دقة` | `decimal.MAX_PREC` | ثابت |
+| `من_نص_عشري` | `decimal.Decimal` | دالة |
 
 ## الملفات
 

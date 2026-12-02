@@ -18,6 +18,7 @@ DECIMAL_FUNCS = {
     "نسخ_عشري": "_apl_decimal_copy",
     "قرّب_عشري": "_apl_decimal_quantize",
     "بدقة_عشري": "_apl_decimal_fma",
+    "من_نص_عشري": "decimal.Decimal",
 }
 
 DECIMAL_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(DECIMAL_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
